@@ -1,0 +1,91 @@
+.header {
+  background-color: #131921;
+  color: white;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  padding: 8px 20px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  margin: 0 20px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.search-bar button {
+  padding: 8px 16px;
+  background-color: #febd69;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-actions a,
+.header-actions button {
+  color: white;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-bar {
+  background-color: #232f3e;
+  padding: 8px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+}
+
+.nav-bar a:hover {
+  background-color: #37475a;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .search-bar {
+    width: 100%;
+    margin: 0;
+  }
+  .nav-bar {
+    flex-wrap: wrap;
+  }
+}

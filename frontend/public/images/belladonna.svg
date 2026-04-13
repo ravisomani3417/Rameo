@@ -1,0 +1,11 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe5e5" />
+      <stop offset="100%" stop-color="#ff8a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#grad3)" />
+  <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#6b0b0b" font-family="Arial, sans-serif" font-size="32">Belladonna</text>
+  <text x="50%" y="57%" dominant-baseline="middle" text-anchor="middle" fill="#6b0b0b" font-family="Arial, sans-serif" font-size="18">6X</text>
+</svg>
